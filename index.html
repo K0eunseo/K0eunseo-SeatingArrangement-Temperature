@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>최적 배정</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <!-- 1페이지 -->
+    <section id="page1" class="page active" aria-labelledby="page1-title">
+      <h1 id="page1-title" class="page-title">앞</h1>
+
+      <div
+        id="float1Grid"
+        class="grid"
+        aria-label="기준 숫자 입력"
+      ></div>
+
+      <div class="page-actions">
+        <p id="page1Message" class="message" role="alert"></p>
+        <button id="toPage2Button" class="complete-button" type="button">
+          완료
+        </button>
+      </div>
+    </section>
+
+    <!-- 2페이지 -->
+    <section id="page2" class="page" aria-labelledby="page2-title">
+      <button
+        class="back-button"
+        type="button"
+        data-target="page1"
+        aria-label="1페이지로 이동"
+      >
+        ←
+      </button>
+
+      <h1 id="page2-title" class="page-title">앞</h1>
+
+      <div
+        id="itemGrid"
+        class="grid"
+        aria-label="이름과 숫자 입력"
+      ></div>
+
+      <div class="page-actions">
+        <p id="page2Message" class="message" role="alert"></p>
+        <button id="toPage3Button" class="complete-button" type="button">
+          완료
+        </button>
+      </div>
+    </section>
+
+    <!-- 3페이지 -->
+    <section id="page3" class="page" aria-labelledby="page3-title">
+      <button
+        class="back-button"
+        type="button"
+        data-target="page1"
+        aria-label="1페이지로 이동"
+      >
+        ←
+      </button>
+
+      <h1 id="page3-title" class="page-title">앞</h1>
+
+      <div
+        id="resultGrid"
+        class="grid"
+        aria-label="최적 배정 결과"
+      ></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
